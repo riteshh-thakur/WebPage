@@ -175,7 +175,7 @@ This project is a comprehensive front-end development assignment to convert a Fi
 
 ## 📦 Deployment
 
-**Live Demo Link:** *[Will be added here]*
+**Live Demo Link:** *https://assignmentclone.netlify.app/*
 
 **Access Instructions:**
 1. Clone or download the project folder
